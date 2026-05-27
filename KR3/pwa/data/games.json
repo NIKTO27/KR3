@@ -1,0 +1,14 @@
+[
+  { "id": "g1", "title": "The Witcher 3: Wild Hunt", "category": "RPG", "description": "Масштабная RPG с открытым миром и глубоким сюжетом.", "price": 999, "stock": 15, "rating": 9.8 },
+  { "id": "g2", "title": "Red Dead Redemption 2", "category": "Action", "description": "Эпический вестерн с огромным открытым миром.", "price": 1499, "stock": 8, "rating": 9.7 },
+  { "id": "g3", "title": "Cyberpunk 2077", "category": "RPG", "description": "Футуристический экшен в мире киберпанка Night City.", "price": 1299, "stock": 20, "rating": 8.5 },
+  { "id": "g4", "title": "Elden Ring", "category": "Action RPG", "description": "Сложная ролевая игра от FromSoftware и Джорджа Мартина.", "price": 1799, "stock": 12, "rating": 9.5 },
+  { "id": "g5", "title": "Hollow Knight", "category": "Metroidvania", "description": "Мрачный атмосферный платформер в подземном королевстве.", "price": 349, "stock": 30, "rating": 9.0 },
+  { "id": "g6", "title": "Hades", "category": "Roguelite", "description": "Динамичный рогалик: сражайся с богами греческого пантеона.", "price": 599, "stock": 25, "rating": 9.2 },
+  { "id": "g7", "title": "Deep Rock Galactic", "category": "Co-op", "description": "Кооперативный шутер про гномов-шахтёров против жуков.", "price": 499, "stock": 18, "rating": 9.1 },
+  { "id": "g8", "title": "Disco Elysium", "category": "RPG", "description": "Уникальная RPG про детектива-алкоголика с утраченной памятью.", "price": 899, "stock": 10, "rating": 9.4 },
+  { "id": "g9", "title": "Stardew Valley", "category": "Simulation", "description": "Уютный симулятор фермы с элементами RPG.", "price": 299, "stock": 50, "rating": 9.0 },
+  { "id": "g10", "title": "DOOM Eternal", "category": "FPS", "description": "Молниеносный шутер: уничтожай демонов под тяжёлый металл.", "price": 799, "stock": 14, "rating": 8.8 },
+  { "id": "g11", "title": "Portal 2", "category": "Puzzle", "description": "Гениальный головоломочный платформер с кооперативом.", "price": 199, "stock": 40, "rating": 9.6 },
+  { "id": "g12", "title": "Sekiro: Shadows Die Twice", "category": "Action", "description": "Жестокий самурайский экшен в феодальной Японии.", "price": 1599, "stock": 9, "rating": 9.3 }
+]
